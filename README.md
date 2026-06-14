@@ -1,0 +1,2 @@
+# Brdy.wish
+Mine forever ♾️
